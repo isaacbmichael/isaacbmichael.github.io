@@ -17,14 +17,14 @@
 <p>I am often asked what I am now. Mathematician, statistician, business owner, founder — the honest answer is that these are not separate lives. They are one line of work, pursued across my whole career, that in the last year became an institution.</p>
 <p>I began in theoretical mathematics, in the hard, quiet discipline of proof — my doctoral work was on integral inequalities, where a result is true or it is not, and elegance is a form of honesty. Mathematics taught me the standard I still use for everything: if you cannot state it precisely, you do not yet understand it.</p>
 <p>Statistics took that standard into public service. At the Centers for Disease Control and Prevention, I co-led national data weighting for the Pregnancy Risk Assessment Monitoring System across 50 jurisdictions — work covering most U.S. live births — building modular, reproducible workflows so that decisions affecting millions of families rested on numbers that could be trusted, checked, and repeated. Through the Statistical Advisory Group I mentored researchers one-on-one, because methods are only as good as the people who wield them.</p>
-<p>Education was the third turn of the same screw. At Louisiana State University, as Program Director of the Virtual Math Research Circle, I expanded a local programme into a year-round, international one — securing multi-year funding, building partnerships, and learning, at ground level, what students can do when a real researcher takes their questions seriously. That lesson is the seed of everything that followed: talent is everywhere; mentorship is not.</p>
+<p>Education was the third turn of the same screw. At Louisiana State University, as Program Director of the Virtual Math Research Circle, I expanded a local program into a year-round, international one — securing multi-year funding, building partnerships, and learning, at ground level, what students can do when a real researcher takes their questions seriously. That lesson is the seed of everything that followed: talent is everywhere; mentorship is not.</p>
 <h3>Founding the Institute</h3>
 <p>In 2026 I founded the Virtual Research Institute to close that gap — an independent, online research institute where students work with expert mentors on real research, to professional standards, from anywhere in the world. Spring 2027 is our soft launch: Research Circles, Research Teams, and, by invitation, Research Extension, led by mentors who are themselves active researchers.</p>
 </div>
 <div class="banner" style="margin-top:2rem"><img src="../assets/img/vri-global-network.jpg" alt="City lights across North America at night, seen from space"></div>
 <div class="prose">
 <h3>Building It With AI</h3>
-<p>What I did not expect, when I began, was how I would build it. Artificial intelligence changed the arithmetic of founding. Working daily with AI systems — an engineering lead, builders, an independent review lane, and a coordinator, each with a defined role, each reviewing the others' work under rules I set — I built the Institute's systems as a single founder. Together we built the Institute's mentor pipeline end to end: application, interview, background screening, agreement, payment setup, readiness training, and clearance, with automated emails at every step and human judgement reserved for the decisions that are properly human. We built student registration with the same care: routine applications decided promptly, families answered within days, and no applicant ever declined by a machine. We built the communications infrastructure — an email assistant that answers routine enquiries across the Institute's offices, and an outreach engine that, on its first day, carried our message to more than fifty thousand educators. And we built the partnerships — a founding academic partnership with LSU's Cain Center, a credit model for universities, and a global affiliate programme — on one principle I will not bend: a single, uniform, honestly stated share, credited once, never stacked.</p>
+<p>What I did not expect, when I began, was how I would build it. Artificial intelligence changed the arithmetic of founding. Working daily with AI systems — an engineering lead, builders, an independent review lane, and a coordinator, each with a defined role, each reviewing the others' work under rules I set — I built the Institute's systems as a single founder. Together we built the Institute's mentor pipeline end to end: application, interview, background screening, agreement, payment setup, readiness training, and clearance, with automated emails at every step and human judgment reserved for the decisions that are properly human. We built student registration with the same care: routine applications decided promptly, families answered within days, and no applicant ever declined by a machine. We built the communications infrastructure — an email assistant that answers routine inquiries across the Institute's offices, and an outreach engine that, on its first day, carried our message to more than fifty thousand educators. And we built the partnerships — a founding academic partnership with LSU's Cain Center, a credit model for universities, and a global affiliate program — on one principle I will not bend: a single, uniform, honestly stated share, credited once, never stacked.</p>
 <p>I direct that team the way I have directed every team: the machines record, move, and remind; people decide. Every consequential approval in the Institute still has a name on it.</p>
 <div class="pull">So — what am I now? I am a mathematician who found, in statistics, a public mission; in education, a human one; and in artificial intelligence, the means to build the institution both missions required. I am the Founder and CEO of the Virtual Research Institute. We need the best minds on the most difficult problems. This is how I intend to gather them.</div>
 </div>
@@ -42,4 +42,28 @@
 </section>
 </main>
 <footer class="site"><p><strong style="color:#fff">Isaac B. Michael, PhD · MApSt</strong> — Mathematician · Statistician · Founder &amp; CEO, Virtual Research Institute</p></footer>
+<script>
+/* Page transitions (Revision 6): fade out briefly on internal navigation; links work unchanged without JS. */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(href)) return;
+    var url;
+    try { url = new URL(a.href, window.location.href); } catch (err) { return; }
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname === window.location.pathname && url.hash) return;
+    e.preventDefault();
+    document.body.classList.add('page-leaving');
+    var done = false;
+    function go() { if (!done) { done = true; window.location.href = a.href; } }
+    setTimeout(go, 190);
+    setTimeout(go, 700);
+  });
+  window.addEventListener('pageshow', function () { document.body.classList.remove('page-leaving'); });
+})();
+</script>
 </body></html>
