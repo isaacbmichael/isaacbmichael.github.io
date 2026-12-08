@@ -18,7 +18,7 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
-| assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — Executive Bio (moved from the Scholarship banner in Revision 7, 2026-12-08) | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
+| assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — Scholarship section banner (moved back from the Executive Bio in Revision 13, 2026-12-08) | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
 | assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
 | assets/img/data-laptop.jpg | A laptop displaying an analytics dashboard with area charts and metrics | portfolio.html — Outreach at Scale / SES card | https://images.unsplash.com/photo-1460925895917-afdab827c52f | Unsplash License |
@@ -117,3 +117,11 @@ At the Founder's direction, Scholarly Travels gains a ninth tile: his own photog
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/jmm-atlanta-street.jpg | Isaac B. Michael on Peachtree Street, downtown Atlanta — AmericasMart banners and the Georgia-Pacific tower behind him, January 2017 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
+
+## Revision 13 — CDC banner, books relocation, new prose, chronological Travels, 2026-12-08
+
+At the Founder's direction, the About page is restructured: (1) the Executive Bio's CDC passage gains a wide banner photograph of the CDC's Roybal Campus (below) immediately after the first CDC paragraph, and his October 2023 arrival photograph moves to after the second CDC paragraph at a new smaller size (36% width, 70% on small screens); (2) the antique-books banner moves from the Executive Bio to the head of the Scholarship section, above "My doctoral work…"; (3) new prose paragraphs follow the Zhilin partnership photograph (Virtual Math Research Circle and the Cain Center–Zhilin collaboration) and the Baylor regalia/Simon photo row (the Baylor research years and conference travel); (4) Scholarly Travels is reordered chronologically, oldest first — Atlanta JMM (January 2017), the IWOTA Germany trip (2017), the MSRI Berkeley stay (June 2018, a date the Founder confirmed for this revision), and Seattle PRAMS (September 2024) — and both Berkeley captions now carry the June 2018 date. The new CDC photograph was chosen to differ from both existing CDC images: it shows the Tom Harkin Global Communications Center's teal glass facade and entrance drive, not the Roybal entrance-sign view on the Portfolio PRAMS card and not the Chamblee Campus aerial on the homepage.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/cdc-campus-wide.jpg | Exterior of the CDC's Tom Harkin Global Communications Center on the Edward R. Roybal Campus, Atlanta — teal glass facade, circular entrance drive and CDC sign | about.html — Executive Bio banner (after the first CDC paragraph) | https://commons.wikimedia.org/wiki/File:Tom_Harkin_Global_Communications_Center_PHIL_8876.tif (Wikimedia Commons; photograph by James Gathany, Centers for Disease Control and Prevention, PHIL 8876) | Public domain (work of the US federal government) |
