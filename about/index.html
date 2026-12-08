@@ -12,21 +12,23 @@
 <main>
 <section>
 <h2 class="sec">Executive Bio</h2>
+<div class="bio-top">
+<div class="prose">
+<p>I work on survey methods, analytics automation, and program operations, with an emphasis on clear documentation and reproducible results.</p>
+<p>At the Centers for Disease Control and Prevention's Pregnancy Risk Assessment Monitoring System (PRAMS), I co-led national data weighting across 50 jurisdictions — covering most U.S. live births. I built modular SAS/R/SQL workflows with automated checks, sampling verification, decision-tree–based nonresponse adjustments, and standard outputs that shortened cycles and improved consistency.</p>
+<p>Beyond the core weighting work, I serve as a statistical mentor and advisor at CDC. Through the Statistical Advisory Group, I work one-on-one with researchers to frame questions, prepare analysis-ready data, and choose appropriate methods — from regression, generalized linear models, and Lasso/Ridge through decision trees, random forests, and structural equation models. I also co-author peer-reviewed studies and review manuscripts for mathematical and statistical journals.</p>
+<p>Outside my federal role, I design evaluation and reporting systems for public agencies — for example, leading survey analysis and SAS-based reporting for Virginia's Comprehensive Harm Reduction program with reusable, privacy-safe code and synthetic data. Beyond public health, I expanded Louisiana State University's Virtual Math Research Circle (VMRC) into a year-round, international program — securing multi-year funding, building partnerships (including memorandums of understanding), and modernizing operations and student protections.</p>
+<p>In 2026 I founded the Virtual Research Institute and serve as its Founder &amp; CEO. The Institute connects students with expert research mentors for guided, mentor-led research — online, to professional standards, from anywhere in the world. Working with a small team of AI systems — engineers, reviewers, and coordinators I direct — I built its mentor onboarding pipeline, its student registration and family-delivery systems, its email and outreach infrastructure, and its partnership and affiliate programs, each under the same discipline I have used in federal statistics: automate the recording, the movement, and the reminding — never the human judgment. The Institute is a continuation of my work at the CDC and at Louisiana State University.</p>
+</div>
 <div class="disc-wrap">
-<button type="button" class="quote-disc" id="quoteDisc" aria-label="Portrait of Isaac B. Michael. Activate to flip the disc and reveal a rotating favourite quotation.">
+<button type="button" class="quote-disc" id="quoteDisc" aria-label="Portrait of Isaac B. Michael. Activate to flip the disc and reveal a rotating favorite quotation.">
 <span class="disc-inner">
 <span class="disc-face disc-front"><img src="../assets/img/isaac-portrait-2.jpg" alt=""></span>
 <span class="disc-face disc-back"><span class="disc-quote" id="discQuote"></span><span class="disc-author" id="discAuthor"></span></span>
 </span>
 </button>
-<p class="disc-caption">Isaac B. Michael, PhD · MApSt — Mathematician, statistician, and founder of the Virtual Research Institute.<br><span class="disc-hint">Tap the portrait to turn the disc — a favourite quotation every few seconds.</span></p>
+<p class="disc-caption">Tap the portrait — a new quotation every few seconds.</p>
 </div>
-<div class="prose">
-<p>I work on survey methods, analytics automation, and programme operations, with an emphasis on clear documentation and reproducible results.</p>
-<p>At the Centers for Disease Control and Prevention's Pregnancy Risk Assessment Monitoring System (PRAMS), I co-led national data weighting across 50 jurisdictions — covering most U.S. live births. I built modular SAS/R/SQL workflows with automated checks, sampling verification, decision-tree–based nonresponse adjustments, and standard outputs that shortened cycles and improved consistency.</p>
-<p>Beyond the core weighting work, I serve as a statistical mentor and advisor at CDC. Through the Statistical Advisory Group, I work one-on-one with researchers to frame questions, prepare analysis-ready data, and choose appropriate methods — from regression, generalised linear models, and Lasso/Ridge through decision trees, random forests, and structural equation models. I also co-author peer-reviewed studies and review manuscripts for mathematical and statistical journals.</p>
-<p>Outside my federal role, I design evaluation and reporting systems for public agencies — for example, leading survey analysis and SAS-based reporting for Virginia's Comprehensive Harm Reduction programme with reusable, privacy-safe code and synthetic data. Beyond public health, I expanded Louisiana State University's Virtual Math Research Circle (VMRC) into a year-round, international programme — securing multi-year funding, building partnerships (including memorandums of understanding), and modernising operations and student protections.</p>
-<p>In 2026 I founded the Virtual Research Institute and serve as its Founder &amp; CEO. The Institute connects students with expert research mentors for guided, mentor-led research — online, to professional standards, from anywhere in the world. Working with a small team of AI systems — engineers, reviewers, and coordinators I direct — I built its mentor onboarding pipeline, its student registration and family-delivery systems, its email and outreach infrastructure, and its partnership and affiliate programmes, each under the same discipline I have used in federal statistics: automate the recording, the movement, and the reminding — never the human judgement. The Institute is a continuation of my work at the CDC and at Louisiana State University.</p>
 </div>
 <p style="margin-top:1.2rem"><a class="btn" href="../building-vri/" style="background:#033843;color:#fff">Building VRI →</a> <a class="btn" href="../portfolio/">Portfolio →</a> <a class="btn" href="../resume/">Résumé &amp; CV →</a></p>
 </section>
@@ -50,7 +52,7 @@
 <section>
 <h2 class="sec">Scholarly Travels</h2>
 <div class="prose">
-<p>Research has taken me to institutes and conferences across the United States and Europe. A few favourite stops:</p>
+<p>Research has taken me to institutes and conferences across the United States and Europe. A few favorite stops:</p>
 </div>
 <div class="gallery">
 <figure class="photo"><img src="../assets/img/msri-berkeley.jpg" alt="MSRI (now SLMath) building at dusk, Berkeley"><figcaption>MSRI — the Mathematical Sciences Research Institute (now SLMath), Berkeley, California.</figcaption></figure>
@@ -260,6 +262,30 @@
     if (document.hidden) stop(); else start();
   });
   start();
+})();
+</script>
+<script>
+/* Page transitions (Revision 6): fade out briefly on internal navigation; links work unchanged without JS. */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(href)) return;
+    var url;
+    try { url = new URL(a.href, window.location.href); } catch (err) { return; }
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname === window.location.pathname && url.hash) return;
+    e.preventDefault();
+    document.body.classList.add('page-leaving');
+    var done = false;
+    function go() { if (!done) { done = true; window.location.href = a.href; } }
+    setTimeout(go, 190);
+    setTimeout(go, 700);
+  });
+  window.addEventListener('pageshow', function () { document.body.classList.remove('page-leaving'); });
 })();
 </script>
 </body></html>
