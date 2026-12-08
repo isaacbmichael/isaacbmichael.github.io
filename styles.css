@@ -126,6 +126,7 @@ footer.site .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:
 footer.site .contact-row a{display:inline-flex;align-items:center;justify-content:center;padding:.3rem;color:var(--teal);text-decoration:none;font-size:1rem;line-height:1}
 footer.site .contact-row a svg{width:1.125em;height:1.125em;fill:currentColor;flex:none;display:block}
 footer.site .contact-row a:hover,footer.site .contact-row a:focus{color:var(--gold)}
+footer.site .copyright-line{margin:0 0 .1rem;font-size:.82rem;color:inherit;opacity:.85}
 footer.site .credits-line{margin-top:.95rem;font-size:.78rem;color:inherit;opacity:.72}
 footer.site .credits-line a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 footer.site .credits-line a:hover,footer.site .credits-line a:focus{color:var(--gold);opacity:1}
