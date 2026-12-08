@@ -18,7 +18,6 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
-| assets/img/mentoring-portrait.jpg | Portrait of a professional man in a dark blazer, white shirt and glasses in a bright office | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1560250097-0b93528c311a | Unsplash License |
 | assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — banner | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
 | assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
@@ -71,8 +70,16 @@ At the Founder's direction: (1) all hardware imagery (circuit board, processor, 
 
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
-| assets/img/ai-abstract-1.jpg | Abstract flowing waves of deep blue light | building-vri.html — banner | https://images.unsplash.com/photo-1620121692029-d088224ddc74 (Unsplash photo 1620121692029-d088224ddc74) | Unsplash License |
 | assets/img/ai-abstract-2.jpg | Cascading streams of glowing green code characters on black | portfolio.html — Building an Institute with AI card | https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5 (Unsplash photo 1526374965328-7f61d4dc18c5) | Unsplash License |
 | assets/img/ai-abstract-3.jpg | 3D digital artwork of the letters "AI" amid swirling lines of light over a dotted field | index.html — Artificial Intelligence pillar | https://images.unsplash.com/photo-1677442136019-21780ecad995 (Unsplash photo 1677442136019-21780ecad995) | Unsplash License |
 | assets/img/vri-online-mentorship.jpg | A laptop on a wooden desk displaying a many-participant video call, coffee mug beside it | index.html — Founder & CEO pillar | https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b (Unsplash photo 1588196749597-9ff075ee6b5b) | Unsplash License |
 | assets/img/vri-global-network.jpg | North America at night from space — city lights forming a web of golden nodes on deep blue | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1446776653964-20c1d3a81b06 (Unsplash photo 1446776653964-20c1d3a81b06) | Unsplash License |
+
+## Revision 5 — Onboarding photo and VRI hero artwork, 2026-12-08
+
+At the Founder's direction: (1) the Portfolio "Mentor Onboarding System — Live" card no longer shows a stock portrait of an unknown man — `assets/img/mentoring-portrait.jpg` was deleted and replaced with a process photograph; (2) the Building VRI banner no longer uses the abstract blue/purple "nebula" image — `assets/img/ai-abstract-1.jpg` was deleted and replaced with the Virtual Research Institute's own homepage hero artwork. Both replacements were visually verified from the downloaded files before installation.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/onboarding-system.jpg | Hands typing on a laptop with an online document open on screen — completing a guided online process; no face shown | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d (Unsplash photo 1486312338219-ce68d2c6f44d) | Unsplash License |
+| assets/img/vri-hero-artwork.jpg | Dark teal mathematical artwork — handwritten equations, a matrix, Maxwell's equations and a glowing gold geometric network | building-vri.html — banner | https://virtualresearchinstitute.org/assets/images/home/vri-hero-abstract-research.webp (hero artwork, Virtual Research Institute homepage) | Virtual Research Institute (virtualresearchinstitute.org) |
