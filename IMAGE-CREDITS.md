@@ -109,3 +109,11 @@ At the Founder's direction: (1) captions for his personal photographs now carry 
 | assets/img/jmm-atlanta.jpg | Atrium of the Atlanta Marriott Marquis from above — the Pulse Loft landing, escalators and conference attendees, January 2017 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
 | assets/img/prams-panel.jpg | Panel session at the National PRAMS Grantee Meeting, Seattle — five panelists at a draped table and a speaker at a lectern, purple-lit stage, September 2024 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
 | assets/img/cdc-arrival.jpg | Isaac B. Michael in glasses and a tan overcoat outside a modern glass building, arriving at the CDC, Atlanta, October 2023 | about.html — Executive Bio figure (after the CDC/PRAMS paragraph) | Founder's own photograph | © Isaac B. Michael |
+
+## Revision 12 — JMM Atlanta street photograph, 2026-12-08
+
+At the Founder's direction, Scholarly Travels gains a ninth tile: his own photograph on Peachtree Street in downtown Atlanta during the Joint Mathematics Meetings (January 2017), placed immediately after the Marriott Marquis atrium tile from the same trip so the two Atlanta photographs sit together. Visually verified from the file before installation: Isaac in a blue sweater in the lower-center foreground, with the AmericasMart banners and the Georgia-Pacific tower behind him. The tile uses the existing op-100 framing so the 320px crop keeps both Isaac and the towers readable.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/jmm-atlanta-street.jpg | Isaac B. Michael on Peachtree Street, downtown Atlanta — AmericasMart banners and the Georgia-Pacific tower behind him, January 2017 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
