@@ -43,15 +43,16 @@ h2.sec{font-size:2.4rem;color:var(--teal);border-bottom:3px solid var(--gold);di
 .prose p{margin-bottom:1.15rem;font-size:1.05rem}
 .prose h3{font-size:1.8rem;color:var(--teal);margin:2rem 0 .6rem}
 .pull{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-style:italic;color:var(--teal);border-left:4px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;margin:2rem 0;line-height:1.35}
-.banner{border-radius:14px;overflow:hidden;margin-bottom:2rem}
+.banner{border-radius:14px;overflow:hidden;margin:2.25rem 0}
+h2.sec+.banner{margin-top:.85rem}
 .banner img{height:320px;width:100%;object-fit:cover}
 figure.photo{margin:2.25rem auto}
 figure.photo img{border-radius:14px;border:3px solid var(--gold);box-shadow:0 8px 28px rgba(20,48,77,.18);width:100%;object-fit:cover}
 figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.85rem;text-align:center}
-.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1.6rem}
+.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:2.25rem}
 .photo-row figure.photo{margin:0}
 .photo-row figure.photo img{height:auto;object-fit:initial}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1.6rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:2.25rem;margin-bottom:2.25rem}
 .gallery figure.photo{margin:0}
 .gallery figure.photo img{height:320px;object-position:50% 20%}
 /* Per-image framing (Founder review 2026-12-08): subjects sit at different heights in each frame, so these override the generic anchors. .card img.op-67 ties .card img.face on specificity and wins by source order; the gallery rules out-specify the gallery default. */
@@ -100,13 +101,13 @@ footer.site strong{color:#14304D!important}
 @media (prefers-reduced-motion: reduce){.disc-inner{transition:none}main,.hero,.stats{animation:none}body,.card,.btn,nav.main a{transition:none}.card:hover,.btn:hover{transform:none}}
 /* About: bio text wraps around the portrait disc (Revision 7) — disc floated right, prose flows around it and runs full width below it */
 .bio-flow::after{content:'';display:block;clear:both}
-.bio-flow .disc-wrap{float:right;width:320px;margin:.3rem 0 1.2rem 2.5rem;shape-outside:circle(160px at 160px 160px);shape-margin:1.6rem}
+.bio-flow .disc-wrap{float:right;width:320px;margin:.3rem 0 2.25rem 2.5rem;shape-outside:circle(160px at 160px 160px);shape-margin:2.25rem}
 .bio-books{clear:both}
 @media(max-width:640px){
- .bio-flow .disc-wrap{float:none;margin:0 auto 1.6rem;shape-outside:none;shape-margin:0}
+ .bio-flow .disc-wrap{float:none;margin:0 auto 2.25rem;shape-outside:none;shape-margin:0}
 }
 /* About Scholarship duo: deliberately smaller than full content width */
-.photo-row{max-width:78%;margin:1.6rem auto 0}
+.photo-row{max-width:78%;margin:2.25rem auto}
 figure.photo.photo-single{max-width:78%;margin:2.25rem auto}
 figure.photo.photo-narrow{max-width:58%}
 figure.photo.photo-small{max-width:36%}
