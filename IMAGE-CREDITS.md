@@ -38,7 +38,7 @@ Personal photographs of Isaac replace several stock images; every image remains 
 | assets/img/isaac-lsu-tower.jpg | Isaac B. Michael in a suit at LSU's Memorial Tower | index.html — Education & Scholarship pillar | Personal photograph, courtesy of Isaac B. Michael. |
 | assets/img/isaac-baylor-regalia.jpg | Isaac B. Michael in Baylor doctoral regalia holding his diploma | about.html — Scholarship | Personal photograph, courtesy of Isaac B. Michael. |
 | assets/img/isaac-barry-simon.jpg | Isaac B. Michael with mathematician Barry Simon | about.html — Scholarship | Personal photograph, courtesy of Isaac B. Michael. |
-| assets/img/isaac-cain-zhilin.jpg | Cain Center / Zhilin Educational Group partnership group photo at LSU (Isaac far right) | portfolio.html — Partnership Architecture card | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-cain-zhilin.jpg | Cain Center / Zhilin Educational Group partnership group photo at LSU (Isaac far right) | about.html — Scholarship / LSU block | Personal photograph, courtesy of Isaac B. Michael. |
 | assets/img/cdc-roybal-campus.jpg | CDC Edward R. Roybal Campus, Atlanta | portfolio.html — PRAMS Data Weighting card | CDC Edward R. Roybal Campus, Atlanta (via robotbutt.com) |
 | assets/img/lsu-memorial-tower.jpg | Memorial Tower, Louisiana State University (aerial) | portfolio.html — VMRC card | LSU Memorial Tower (lsu.edu) |
 | assets/img/baylor-pat-neff.jpg | Pat Neff Hall, Baylor University | about.html — Scholarship / Baylor block | Pat Neff Hall, Baylor University (baylor.edu) |
@@ -98,4 +98,4 @@ At the Founder's direction, the About Scholarship LSU block is reordered (headin
 
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
-| assets/img/lsu-zhilin-meeting.jpg | Isaac B. Michael with Cain Center colleagues and Zhilin Educational Group partners in conversation at LSU | about.html — Scholarship / LSU block | Founder's own photograph | © Isaac B. Michael |
+| assets/img/lsu-zhilin-meeting.jpg | Isaac B. Michael with Cain Center colleagues and Zhilin Educational Group partners in conversation at LSU | portfolio.html — Partnership Architecture card | Founder's own photograph | © Isaac B. Michael |
