@@ -20,7 +20,6 @@
 <span class="disc-face disc-back"><span class="disc-quote" id="discQuote"></span><span class="disc-author" id="discAuthor"></span></span>
 </span>
 </button>
-<p class="disc-caption">Tap the portrait — a new quotation every few seconds.</p>
 </div>
 <p>I work on survey methods, analytics automation, and program operations, with an emphasis on clear documentation and reproducible results.</p>
 <p>At the Centers for Disease Control and Prevention's Pregnancy Risk Assessment Monitoring System (PRAMS), I co-led national data weighting across 50 jurisdictions — covering most U.S. live births. I built modular SAS/R/SQL workflows with automated checks, sampling verification, decision-tree–based nonresponse adjustments, and standard outputs that shortened cycles and improved consistency.</p>
@@ -46,11 +45,14 @@
 <figure class="photo"><img src="../assets/img/isaac-baylor-regalia.jpg" alt="Isaac B. Michael in Baylor doctoral regalia holding his diploma"><figcaption>Doctoral regalia, Baylor University, 2019.</figcaption></figure>
 <figure class="photo"><img src="../assets/img/isaac-barry-simon.jpg" alt="Isaac B. Michael with mathematician Barry Simon"><figcaption>With mathematician Barry Simon.</figcaption></figure>
 </div>
-<div class="banner" style="margin-top:1.8rem"><img src="../assets/img/lsu-quad.jpg" alt="The Quadrangle at Louisiana State University — live oaks and lawn, with an arched Spanish-style building beyond"></div>
 <div class="prose">
 <h3>Louisiana State University</h3>
+</div>
+<div class="banner" style="margin-top:1rem"><img src="../assets/img/lsu-quad.jpg" alt="The Quadrangle at Louisiana State University — live oaks and lawn, with an arched Spanish-style building beyond"></div>
+<div class="prose">
 <p>I returned to graduate study at Louisiana State University, earning a Master of Applied Statistics (MApStat) in 2023 — training in applied statistics and survey methodology that became the statistical toolkit behind my work at the CDC. I now serve at LSU as Program Director of the Virtual Math Research Circle, in the Gordon A. Cain Center for STEM Literacy.</p>
 </div>
+<figure class="photo photo-single"><img src="../assets/img/lsu-zhilin-meeting.jpg" alt="Isaac B. Michael with Cain Center colleagues and Zhilin Educational Group partners at LSU"><figcaption>Cain Center partnership with Zhilin Educational Group, at LSU.</figcaption></figure>
 </section>
 <section>
 <h2 class="sec">Scholarly Travels</h2>
@@ -254,7 +256,7 @@
   }
   function start() {
     stop();
-    if (!reduced) timer = setInterval(flip, 6000);
+    if (!reduced) timer = setInterval(flip, 10000);
   }
   function stop() {
     if (timer) { clearInterval(timer); timer = null; }
