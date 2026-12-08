@@ -8,9 +8,7 @@ All images below were downloaded locally into `assets/img/` (plus `assets/portra
 | assets/img/hero-network.jpg | Earth / global network at night (hero texture) | https://images.unsplash.com/photo-1451187580459-43490279c0fa (Unsplash photo 1451187580459-43490279c0fa) | Unsplash License |
 | assets/img/data-dashboard.jpg | Data analytics dashboard | https://images.unsplash.com/photo-1551288049-bebda4e38f71 (Unsplash photo 1551288049-bebda4e38f71) | Unsplash License |
 | assets/img/mathematics.jpg | Mathematical formulas / theory | https://images.unsplash.com/photo-1635070041078-e363dbe005cb (Unsplash photo 1635070041078-e363dbe005cb) | Unsplash License |
-| assets/img/ai-neural.jpg | Circuit board / computing hardware macro (AI & computing) | https://images.unsplash.com/photo-1518770660439-4636190af475 (Unsplash photo 1518770660439-4636190af475) | Unsplash License |
 | assets/img/mentorship.jpg | Professionals in dress shirts reviewing documents/charts at a desk with laptops (formal mentorship / rigorous document review) | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 (Unsplash photo 1454165804606-c3d57bc86b40) | Unsplash License |
-| assets/img/campus.jpg | University campus building | https://images.unsplash.com/photo-1562774053-701939374585 (Unsplash photo 1562774053-701939374585) | Unsplash License |
 | assets/img/research-desk.jpg | Research writing / study desk | https://images.unsplash.com/photo-1434030216411-0b793f4b4173 (Unsplash photo 1434030216411-0b793f4b4173) | Unsplash License |
 
 ## Uniqueness pass — Founder feedback, 2026-12-07 ("NOT the same picture twice — keep them all unique")
@@ -19,11 +17,8 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
-| assets/img/ai-datacentre.jpg | Server racks behind mesh doors, glowing green/amber cabling in a dark data centre | index.html — Artificial Intelligence pillar | https://images.unsplash.com/photo-1558494949-ef010cbdcc31 | Unsplash License |
-| assets/img/ai-chip.jpg | Macro photograph of an AMD Ryzen processor seated in its socket on a motherboard | portfolio.html — Building an Institute with AI | https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea | Unsplash License |
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
 | assets/img/mentoring-portrait.jpg | Portrait of a professional man in a dark blazer, white shirt and glasses in a bright office | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1560250097-0b93528c311a | Unsplash License |
-| assets/img/institute-building.jpg | A modern red-brick university academic building with a glass entrance, lawns in front | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1592280771190-3e2e4d571952 | Unsplash License |
 | assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — banner | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
 | assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
@@ -67,5 +62,17 @@ Fonts: Cormorant Garamond + Inter via Google Fonts (loaded remotely at view time
 
 ## Replacements — Founder feedback, 2026-12-07
 
-- `assets/img/ai-neural.jpg` — REPLACED per Founder feedback ("No robot on the bench please. Get a new AI picture."). The earlier pick (Unsplash photo 1620712943543-bcc4688e7485, a humanoid robot) was removed everywhere (index.html, building-vri.html, portfolio.html) and replaced with a macro photograph of a circuit board / motherboard with microchips and capacitors (Unsplash photo 1518770660439-4636190af475) — no robots, no humanoid figures. New image visually verified from the downloaded file before installation.
+- `assets/img/ai-neural.jpg` — REPLACED per Founder feedback ("No robot on the bench please. Get a new AI picture."). The earlier pick (Unsplash photo 1620712943543-bcc4688e7485, a humanoid robot) was removed everywhere (index.html, building-vri.html, portfolio.html) and replaced with a macro photograph of a circuit board / motherboard with microchips and capacitors (Unsplash photo 1518770660439-4636190af475) — no robots, no humanoid figures. New image visually verified from the downloaded file before installation. (Superseded in Revision 4, 2026-12-08 — see below: the circuit-board image was itself replaced by an abstract image at the Founder's direction, since he does not work with hardware.)
 - `assets/img/mentorship.jpg` — REPLACED per Founder feedback ("I do NOT like women with buzz cuts wearing jeans. I want professionalism and rigor."). The earlier pick (Unsplash photo 1522202176988-66273c2fd55f, a casual laughing café group in denim) was removed everywhere (index.html ×2, building-vri.html, portfolio.html ×2) and replaced with professionals in formal dress shirts reviewing handwritten charts and documents at a desk with laptops (Unsplash photo 1454165804606-c3d57bc86b40) — business attire, no denim, no casual café scene. New image visually verified from the downloaded file before installation; alt text updated to match.
+
+## Revision 4 — No hardware, no buildings for an online institute, 2026-12-08
+
+At the Founder's direction: (1) all hardware imagery (circuit board, processor, server racks) is removed — he works in software and statistics, not hardware, and the images misled; (2) physical campus/building photographs are removed from the Virtual Research Institute slots — VRI is an online institute and has no building. The five replaced files — `assets/img/ai-neural.jpg`, `assets/img/ai-chip.jpg`, `assets/img/ai-datacentre.jpg`, `assets/img/campus.jpg`, `assets/img/institute-building.jpg` — were deleted from `assets/img/` and their rows removed above. Every replacement was visually verified from the downloaded file before installation.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/ai-abstract-1.jpg | Abstract flowing waves of deep blue light | building-vri.html — banner | https://images.unsplash.com/photo-1620121692029-d088224ddc74 (Unsplash photo 1620121692029-d088224ddc74) | Unsplash License |
+| assets/img/ai-abstract-2.jpg | Cascading streams of glowing green code characters on black | portfolio.html — Building an Institute with AI card | https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5 (Unsplash photo 1526374965328-7f61d4dc18c5) | Unsplash License |
+| assets/img/ai-abstract-3.jpg | 3D digital artwork of the letters "AI" amid swirling lines of light over a dotted field | index.html — Artificial Intelligence pillar | https://images.unsplash.com/photo-1677442136019-21780ecad995 (Unsplash photo 1677442136019-21780ecad995) | Unsplash License |
+| assets/img/vri-online-mentorship.jpg | A laptop on a wooden desk displaying a many-participant video call, coffee mug beside it | index.html — Founder & CEO pillar | https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b (Unsplash photo 1588196749597-9ff075ee6b5b) | Unsplash License |
+| assets/img/vri-global-network.jpg | North America at night from space — city lights forming a web of golden nodes on deep blue | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1446776653964-20c1d3a81b06 (Unsplash photo 1446776653964-20c1d3a81b06) | Unsplash License |
