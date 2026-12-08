@@ -4,12 +4,10 @@ All images below were downloaded locally into `assets/img/` (plus `assets/portra
 
 | File | Subject | Source page / CDN URL | License |
 |---|---|---|---|
-| assets/portrait.jpg | Portrait of Isaac B. Michael | Founder-supplied profile reference at ~/workspace/profile-images/user-profile-reference.jpg (verified JPEG, 150×150 — low resolution, see build notes) | Founder's own image |
+| assets/portrait.jpg | Portrait of Isaac B. Michael | Personal photograph, courtesy of Isaac B. Michael. | Founder's own image |
 | assets/img/hero-network.jpg | Earth / global network at night (hero texture) | https://images.unsplash.com/photo-1451187580459-43490279c0fa (Unsplash photo 1451187580459-43490279c0fa) | Unsplash License |
-| assets/img/public-health.jpg | Public-health professional / medical data | https://images.unsplash.com/photo-1576091160399-112ba8d25d1d (Unsplash photo 1576091160399-112ba8d25d1d) | Unsplash License |
 | assets/img/data-dashboard.jpg | Data analytics dashboard | https://images.unsplash.com/photo-1551288049-bebda4e38f71 (Unsplash photo 1551288049-bebda4e38f71) | Unsplash License |
 | assets/img/mathematics.jpg | Mathematical formulas / theory | https://images.unsplash.com/photo-1635070041078-e363dbe005cb (Unsplash photo 1635070041078-e363dbe005cb) | Unsplash License |
-| assets/img/library.jpg | Classical library / scholarship | https://images.unsplash.com/photo-1507842217343-583bb7270b66 (Unsplash photo 1507842217343-583bb7270b66) | Unsplash License |
 | assets/img/ai-neural.jpg | Circuit board / computing hardware macro (AI & computing) | https://images.unsplash.com/photo-1518770660439-4636190af475 (Unsplash photo 1518770660439-4636190af475) | Unsplash License |
 | assets/img/mentorship.jpg | Professionals in dress shirts reviewing documents/charts at a desk with laptops (formal mentorship / rigorous document review) | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 (Unsplash photo 1454165804606-c3d57bc86b40) | Unsplash License |
 | assets/img/campus.jpg | University campus building | https://images.unsplash.com/photo-1562774053-701939374585 (Unsplash photo 1562774053-701939374585) | Unsplash License |
@@ -26,17 +24,44 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
 | assets/img/mentoring-portrait.jpg | Portrait of a professional man in a dark blazer, white shirt and glasses in a bright office | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1560250097-0b93528c311a | Unsplash License |
 | assets/img/institute-building.jpg | A modern red-brick university academic building with a glass entrance, lawns in front | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1592280771190-3e2e4d571952 | Unsplash License |
-| assets/img/vmrc-lecturehall.jpg | Rows of empty wooden seats in a university lecture hall | portfolio.html — VMRC card | https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4e0 | Unsplash License |
 | assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — banner | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
 | assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
-| assets/img/campus-graduates.jpg | Graduates in black gowns with teal-and-gold hoods throwing their caps at sunset | portfolio.html — Partnership Architecture card | https://images.unsplash.com/photo-1541339907198-e08756dedf3f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
 | assets/img/data-laptop.jpg | A laptop displaying an analytics dashboard with area charts and metrics | portfolio.html — Outreach at Scale / SES card | https://images.unsplash.com/photo-1460925895917-afdab827c52f | Unsplash License |
 | assets/img/training-study.jpg | A laptop and an open notebook with a pen on a wooden study desk by a window | portfolio.html — PRAMS Training and Templates card | https://images.unsplash.com/photo-1501504905252-473c47e087f8 | Unsplash License |
-| assets/img/public-health-laptop.jpg | A clinician's hands typing at a laptop, a stethoscope in the foreground | portfolio.html — PRAMS Data Weighting (CDC) card | https://images.unsplash.com/photo-1576091160550-2173dba999ef | Unsplash License |
 | assets/img/mathematics-linear.jpg | Close-up of a printed system of linear equations on paper | portfolio.html — Methods, Automation & Reproducible Workflows card | https://images.unsplash.com/photo-1509228468518-180dd4864904 | Unsplash License |
 | assets/img/registration-desk.jpg | Official forms and paperwork with a phone calculator laid out flat on a dark desk | portfolio.html — Student Registration & Family Delivery card | https://images.unsplash.com/photo-1554224154-26032ffc0d07 | Unsplash License |
 | assets/img/research-writing.jpg | Hands writing in a bound planner/report notebook on a wooden desk | portfolio.html — Virginia Comprehensive Harm Reduction card | https://images.unsplash.com/photo-1456324504439-367cee3b3c32 | Unsplash License |
+
+## Revision 2 — Founder photos & institutions, 2026-12-08
+
+Personal photographs of Isaac replace several stock images; every image remains unique (one file, one slot). The stock files displaced by this revision — `library.jpg`, `public-health-laptop.jpg`, `vmrc-lecturehall.jpg`, `campus-graduates.jpg` — were deleted from `assets/img/` and their rows removed above.
+
+| File | Subject | Used in | Source |
+|---|---|---|---|
+| assets/portrait.jpg | Isaac B. Michael headshot (hero) | index.html — hero | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-portrait-2.jpg | Isaac B. Michael headshot, second angle | about.html — bio portrait figure | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-lsu-tower.jpg | Isaac B. Michael in a suit at LSU's Memorial Tower | index.html — Education & Scholarship pillar | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-baylor-regalia.jpg | Isaac B. Michael in Baylor doctoral regalia holding his diploma | about.html — Scholarship | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-barry-simon.jpg | Isaac B. Michael with mathematician Barry Simon | about.html — Scholarship | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/isaac-cain-zhilin.jpg | Cain Center / Zhilin Educational Group partnership group photo at LSU (Isaac far right) | portfolio.html — Partnership Architecture card | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/cdc-roybal-campus.jpg | CDC Edward R. Roybal Campus, Atlanta | portfolio.html — PRAMS Data Weighting card | CDC Edward R. Roybal Campus, Atlanta (via robotbutt.com) |
+| assets/img/lsu-memorial-tower.jpg | Memorial Tower, Louisiana State University (aerial) | portfolio.html — VMRC card | LSU Memorial Tower (lsu.edu) |
+| assets/img/baylor-pat-neff.jpg | Pat Neff Hall, Baylor University | about.html — Scholarship / Baylor block | Pat Neff Hall, Baylor University (baylor.edu) |
+
+## Revision 3 — CDC Chamblee & Scholarly Travels, 2026-12-08
+
+The Statistics & Public Health pillar on index.html now uses a photograph of the CDC's own Chamblee Campus; the stock file it displaced — `public-health.jpg` — was deleted from `assets/img/` and its row removed above. About.html gains a "Scholarly Travels" gallery (MSRI/SLMath, San Francisco, Chemnitz, Berlin, the Bastei Bridge, Seattle PRAMS).
+
+| File | Subject | Used in | Source |
+|---|---|---|---|
+| assets/img/cdc-chamblee-campus.jpg | CDC Chamblee Campus, Atlanta (aerial) | index.html — Statistics & Public Health pillar | CDC Chamblee Campus aerial, Atlanta (via Dailymotion) |
+| assets/img/msri-berkeley.jpg | MSRI (now SLMath) building at dusk, Berkeley | about.html — Scholarly Travels | SLMath (MSRI), Berkeley (via X/@SLMath) |
+| assets/img/tu-chemnitz.jpg | Technische Universität Chemnitz main building | about.html — Scholarly Travels | Technische Universität Chemnitz (Wikimedia Commons) |
+| assets/img/travel-golden-gate.jpg | Isaac B. Michael at the Golden Gate Bridge, San Francisco | about.html — Scholarly Travels | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/travel-seattle-prams.jpg | Isaac B. Michael (centre) with two colleagues under the Space Needle, Seattle | about.html — Scholarly Travels | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/travel-berlin.jpg | Isaac B. Michael at the Kaiser Wilhelm Memorial Church entrance, Berlin | about.html — Scholarly Travels | Personal photograph, courtesy of Isaac B. Michael. |
+| assets/img/travel-bastei.jpg | Isaac B. Michael at the Bastei Bridge rock formations, Saxon Switzerland | about.html — Scholarly Travels | Personal photograph, courtesy of Isaac B. Michael. |
 
 Fonts: Cormorant Garamond + Inter via Google Fonts (loaded remotely at view time; standard for a static preview).
 

@@ -43,6 +43,14 @@ h2.sec{font-size:2.4rem;color:var(--teal);border-bottom:3px solid var(--gold);di
 .pull{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-style:italic;color:var(--teal);border-left:4px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;margin:2rem 0;line-height:1.35}
 .banner{border-radius:14px;overflow:hidden;margin-bottom:2rem}
 .banner img{height:320px;width:100%;object-fit:cover}
+figure.photo{margin:0 0 1.6rem}
+figure.photo img{border-radius:14px;border:3px solid var(--gold);box-shadow:0 8px 28px rgba(3,56,67,.18);width:100%;object-fit:cover}
+figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.55rem;text-align:center}
+.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1.6rem}
+.photo-row figure.photo img{height:340px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1.6rem}
+.gallery figure.photo{margin:0}
+.gallery figure.photo img{height:320px}
 .timeline{border-left:3px solid var(--gold);margin:1.5rem 0 0 .5rem;padding-left:1.6rem}
 .timeline div{margin-bottom:1.4rem;position:relative}
 .timeline div::before{content:'';position:absolute;left:-1.98rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gold);border:2px solid var(--teal)}
@@ -62,3 +70,20 @@ footer.site a{color:var(--gold)}
  .burger{display:block}
  header.site{position:relative}
 }
+/* Rotating quote disc (About) */
+.disc-wrap{max-width:340px;margin:0 auto 1.8rem;text-align:center}
+.quote-disc{display:block;width:min(320px,82vw);aspect-ratio:1/1;margin:0 auto;padding:0;background:none;border:0;cursor:pointer;perspective:1200px;-webkit-tap-highlight-color:transparent}
+.quote-disc:focus-visible{outline:3px solid var(--gold);outline-offset:6px;border-radius:50%}
+.disc-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.4,.1,.2,1)}
+.quote-disc.flipped .disc-inner{transform:rotateY(180deg)}
+.disc-face{position:absolute;inset:0;display:block;border-radius:50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.disc-front{border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35)}
+.disc-front img{width:100%;height:100%;object-fit:cover}
+.disc-back{transform:rotateY(180deg);background:radial-gradient(circle at 50% 38%,var(--teal2),var(--teal) 72%);color:var(--ivory);border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.4rem;text-align:center}
+.disc-quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.28rem;line-height:1.32}
+.disc-quote.long{font-size:1.08rem}
+.disc-quote.xlong{font-size:.95rem;line-height:1.28}
+.disc-author{display:block;margin-top:.7rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.disc-caption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.9rem}
+.disc-hint{font-size:.8rem}
+@media (prefers-reduced-motion: reduce){.disc-inner{transition:none}}

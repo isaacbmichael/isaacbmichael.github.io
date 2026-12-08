@@ -13,6 +13,15 @@
 <section>
 <h2 class="sec">Executive Bio</h2>
 <div class="banner"><img src="assets/img/library-antique.jpg" alt="Antique books on wooden library shelves"></div>
+<div class="disc-wrap">
+<button type="button" class="quote-disc" id="quoteDisc" aria-label="Portrait of Isaac B. Michael. Activate to flip the disc and reveal a rotating favourite quotation.">
+<span class="disc-inner">
+<span class="disc-face disc-front"><img src="assets/img/isaac-portrait-2.jpg" alt=""></span>
+<span class="disc-face disc-back"><span class="disc-quote" id="discQuote"></span><span class="disc-author" id="discAuthor"></span></span>
+</span>
+</button>
+<p class="disc-caption">Isaac B. Michael, PhD — Founder &amp; CEO, Virtual Research Institute.<br><span class="disc-hint">Tap the portrait to turn the disc — a favourite quotation every few seconds.</span></p>
+</div>
 <div class="prose">
 <p>I turn complex data into decisions leaders can trust, blending survey methods, analytics automation, and day-to-day programme operations with clear documentation and reproducible results.</p>
 <p>At the Centers for Disease Control and Prevention's Pregnancy Risk Assessment Monitoring System (PRAMS), I co-led national data weighting across 50 jurisdictions — covering most U.S. live births. I built modular SAS/R/SQL workflows with automated checks, sampling verification, decision-tree–based nonresponse adjustments, and standard outputs that shortened cycles and improved consistency.</p>
@@ -28,7 +37,230 @@
 <div class="prose">
 <p>My doctoral work was on integral inequalities, in theoretical mathematics — where a result is true or it is not, and elegance is a form of honesty.</p>
 </div>
+<div class="banner" style="margin-top:1.8rem"><img src="assets/img/baylor-pat-neff.jpg" alt="Pat Neff Hall, Baylor University"></div>
+<div class="prose">
+<h3>Baylor University</h3>
+<p>My doctorate is from Baylor University, where I studied under Fritz Gesztesy and Lance L. Littlejohn — two masters of spectral theory and orthogonal polynomials who taught me that a proof is an act of honesty, stated precisely or not at all.</p>
+<p><strong>Dissertation:</strong> <em>On Birman–Hardy–Rellich-type Inequalities</em> — PhD in Mathematics, Baylor University, 2019. Advisors: Fritz Gesztesy and Lance L. Littlejohn. The dissertation develops Birman's sequence of integral inequalities — containing the classical Hardy and Rellich inequalities as special cases — on a more general Hilbert space of functions, with optimal constants and logarithmic refinements. I also earned my MS in Mathematics at Baylor (2015), after a BS in Mathematics at Tarleton State University (2013).</p>
+</div>
+<div class="photo-row">
+<figure class="photo"><img src="assets/img/isaac-baylor-regalia.jpg" alt="Isaac B. Michael in Baylor doctoral regalia holding his diploma"><figcaption>Doctoral regalia, Baylor University, 2019.</figcaption></figure>
+<figure class="photo"><img src="assets/img/isaac-barry-simon.jpg" alt="Isaac B. Michael with mathematician Barry Simon"><figcaption>With mathematician Barry Simon.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2 class="sec">Scholarly Travels</h2>
+<div class="prose">
+<p>Research has taken me to institutes and conferences across the United States and Europe. A few favourite stops:</p>
+</div>
+<div class="gallery">
+<figure class="photo"><img src="assets/img/msri-berkeley.jpg" alt="MSRI (now SLMath) building at dusk, Berkeley"><figcaption>MSRI — the Mathematical Sciences Research Institute (now SLMath), Berkeley, California.</figcaption></figure>
+<figure class="photo"><img src="assets/img/travel-golden-gate.jpg" alt="Isaac B. Michael at the Golden Gate Bridge, San Francisco"><figcaption>San Francisco, during a research stay at MSRI.</figcaption></figure>
+<figure class="photo"><img src="assets/img/tu-chemnitz.jpg" alt="Technische Universität Chemnitz main building"><figcaption>Technische Universität Chemnitz, Germany — IWOTA 2017, where I presented on Birman's sequence of Hardy–Rellich-type inequalities.</figcaption></figure>
+<figure class="photo"><img src="assets/img/travel-berlin.jpg" alt="Isaac B. Michael at the Kaiser Wilhelm Memorial Church entrance, Berlin"><figcaption>Berlin, during the IWOTA trip to Germany.</figcaption></figure>
+<figure class="photo"><img src="assets/img/travel-bastei.jpg" alt="Isaac B. Michael at the Bastei Bridge rock formations, Saxon Switzerland"><figcaption>The Bastei Bridge, Saxon Switzerland, Germany.</figcaption></figure>
+<figure class="photo"><img src="assets/img/travel-seattle-prams.jpg" alt="Isaac B. Michael with two colleagues under the Space Needle, Seattle"><figcaption>Seattle, for the National PRAMS Conference — at the Space Needle with colleagues.</figcaption></figure>
+</div>
 </section>
 </main>
 <footer class="site"><p><strong style="color:#fff">Isaac B. Michael, PhD · MS · MApSt</strong> — Founder &amp; CEO, <a href="building-vri.html">Virtual Research Institute</a></p></footer>
+
+<script>
+(function () {
+  var QUOTES = [
+  {
+    "t": "A mathematician, like a painter or a poet, is a maker of patterns.",
+    "a": "G. H. Hardy"
+  },
+  {
+    "t": "Mathematics is the art of giving the same name to different things.",
+    "a": "Henri Poincaré"
+  },
+  {
+    "t": "All models are wrong, but some are useful.",
+    "a": "George E. P. Box"
+  },
+  {
+    "t": "A wise man proportions his belief to the evidence.",
+    "a": "David Hume"
+  },
+  {
+    "t": "If I have seen further it is by standing on the shoulders of giants.",
+    "a": "Isaac Newton"
+  },
+  {
+    "t": "God does not play dice with the universe.",
+    "a": "Albert Einstein"
+  },
+  {
+    "t": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "a": "Richard P. Feynman"
+  },
+  {
+    "t": "Nothing is too wonderful to be true, if it be consistent with the laws of nature.",
+    "a": "Michael Faraday"
+  },
+  {
+    "t": "The Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves.",
+    "a": "Ada Lovelace"
+  },
+  {
+    "t": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+    "a": "Alan Turing"
+  },
+  {
+    "t": "Philosophy is written in that great book, the universe … it is written in the language of mathematics.",
+    "a": "Galileo Galilei"
+  },
+  {
+    "t": "Probability theory is nothing but common sense reduced to calculation.",
+    "a": "Pierre-Simon Laplace"
+  },
+  {
+    "t": "An approximate answer to the right question is worth far more than the exact answer to the wrong one.",
+    "a": "John W. Tukey"
+  },
+  {
+    "t": "The purpose of computing is insight, not numbers.",
+    "a": "Richard Hamming"
+  },
+  {
+    "t": "We must know — we will know!",
+    "a": "David Hilbert"
+  },
+  {
+    "t": "One never notices what has been done; one can only see what remains to be done.",
+    "a": "Marie Curie"
+  },
+  {
+    "t": "When you can measure what you are speaking about, and express it in numbers, you know something about it.",
+    "a": "Lord Kelvin"
+  },
+  {
+    "t": "Thoroughly conscious ignorance is the prelude to every real advance in science.",
+    "a": "James Clerk Maxwell"
+  },
+  {
+    "t": "Ignorance more frequently begets confidence than does knowledge.",
+    "a": "Charles Darwin"
+  },
+  {
+    "t": "In mathematics you don't understand things. You just get used to them.",
+    "a": "John von Neumann"
+  },
+  {
+    "t": "The heart has its reasons which reason knows nothing of.",
+    "a": "Blaise Pascal"
+  },
+  {
+    "t": "There is nothing either good or bad, but thinking makes it so.",
+    "a": "William Shakespeare"
+  },
+  {
+    "t": "I declare after all there is no enjoyment like reading!",
+    "a": "Jane Austen"
+  },
+  {
+    "t": "We are all in the gutter, but some of us are looking at the stars.",
+    "a": "Oscar Wilde"
+  },
+  {
+    "t": "Tell all the truth but tell it slant—",
+    "a": "Emily Dickinson"
+  },
+  {
+    "t": "Mathematics, rightly viewed, possesses not only truth, but supreme beauty.",
+    "a": "Bertrand Russell"
+  },
+  {
+    "t": "Mathematics is the queen of the sciences and number theory is the queen of mathematics.",
+    "a": "Carl Friedrich Gauss"
+  },
+  {
+    "t": "Errors using inadequate data are much less than those using no data at all.",
+    "a": "Charles Babbage"
+  },
+  {
+    "t": "A new scientific truth does not triumph by convincing its opponents... but rather because its opponents eventually die.",
+    "a": "Max Planck"
+  },
+  {
+    "t": "Science is what we understand well enough to explain to a computer. Art is everything else we do.",
+    "a": "Donald E. Knuth"
+  },
+  {
+    "t": "God created the integers; all else is the work of man.",
+    "a": "Leopold Kronecker"
+  },
+  {
+    "t": "Not all those who wander are lost.",
+    "a": "J. R. R. Tolkien"
+  },
+  {
+    "t": "An equation means nothing to me unless it expresses a thought of God.",
+    "a": "Srinivasa Ramanujan"
+  },
+  {
+    "t": "Beware; for I am fearless, and therefore powerful.",
+    "a": "Mary Shelley"
+  },
+  {
+    "t": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth.",
+    "a": "Arthur Conan Doyle"
+  },
+  {
+    "t": "I am large, I contain multitudes.",
+    "a": "Walt Whitman"
+  },
+  {
+    "t": "Life is the flower for which love is the honey.",
+    "a": "Victor Hugo"
+  },
+  {
+    "t": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+    "a": "F. Scott Fitzgerald"
+  },
+  {
+    "t": "Two roads diverged in a wood, and I— I took the one less traveled by...",
+    "a": "Robert Frost"
+  },
+  {
+    "t": "Call me Ishmael.",
+    "a": "Herman Melville"
+  }
+];
+  var disc = document.getElementById('quoteDisc');
+  if (!disc) return;
+  var qEl = document.getElementById('discQuote');
+  var aEl = document.getElementById('discAuthor');
+  var idx = 0, flipped = false, stale = false, timer = null;
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function setQuote() {
+    var q = QUOTES[idx];
+    idx = (idx + 1) % QUOTES.length;
+    qEl.textContent = '\u201C' + q.t + '\u201D';
+    aEl.textContent = '\u2014 ' + q.a;
+    qEl.className = 'disc-quote' + (q.t.length > 135 ? ' xlong' : (q.t.length > 90 ? ' long' : ''));
+  }
+  function flip() {
+    flipped = !flipped;
+    if (flipped && stale) setQuote();
+    if (!flipped) stale = true;
+    disc.classList.toggle('flipped', flipped);
+  }
+  function start() {
+    stop();
+    if (!reduced) timer = setInterval(flip, 6000);
+  }
+  function stop() {
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+  setQuote();
+  disc.addEventListener('click', function () { flip(); start(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) stop(); else start();
+  });
+  start();
+})();
+</script>
 </body></html>
