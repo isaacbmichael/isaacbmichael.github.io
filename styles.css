@@ -120,3 +120,20 @@ body.page-leaving{opacity:0}
 .btn{transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,48,77,.22)}
 nav.main a{transition:color .2s ease,border-color .2s ease}
+
+/* Footer contact row + credits line (Revision 19) */
+footer.site .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem 1.7rem;margin-top:1.15rem}
+footer.site .contact-row a{display:inline-flex;align-items:center;gap:.45rem;color:inherit;opacity:.78;text-decoration:none;font-size:.88rem;font-weight:600;letter-spacing:.02em}
+footer.site .contact-row a svg{width:1.05rem;height:1.05rem;fill:currentColor;flex:none}
+footer.site .contact-row a:hover,footer.site .contact-row a:focus{color:var(--gold);opacity:1}
+footer.site .credits-line{margin-top:.95rem;font-size:.78rem;color:inherit;opacity:.72}
+footer.site .credits-line a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+footer.site .credits-line a:hover,footer.site .credits-line a:focus{color:var(--gold);opacity:1}
+/* Credits page (Revision 19) */
+.credit-group{margin-bottom:2.4rem}
+.credit-group h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;color:var(--teal);margin-bottom:.5rem}
+.credit-list{list-style:none}
+.credit-list li{padding:.6rem 0;border-bottom:1px solid var(--line);font-size:.94rem}
+.credit-list li:last-child{border-bottom:0}
+.credit-list .what{font-weight:600}
+.credit-list .meta{color:var(--muted)}
