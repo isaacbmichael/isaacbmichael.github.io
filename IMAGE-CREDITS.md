@@ -1,0 +1,46 @@
+# Image Credits — fresh-preview
+
+All images below were downloaded locally into `assets/img/` (plus `assets/portrait.jpg`) on 2026-12-07. No remote/hotlinked images are used in the HTML. Unsplash images are used under the Unsplash License (free to use, no attribution required; attribution recorded here as good practice): https://unsplash.com/license
+
+| File | Subject | Source page / CDN URL | License |
+|---|---|---|---|
+| assets/portrait.jpg | Portrait of Isaac B. Michael | Founder-supplied profile reference at ~/workspace/profile-images/user-profile-reference.jpg (verified JPEG, 150×150 — low resolution, see build notes) | Founder's own image |
+| assets/img/hero-network.jpg | Earth / global network at night (hero texture) | https://images.unsplash.com/photo-1451187580459-43490279c0fa (Unsplash photo 1451187580459-43490279c0fa) | Unsplash License |
+| assets/img/public-health.jpg | Public-health professional / medical data | https://images.unsplash.com/photo-1576091160399-112ba8d25d1d (Unsplash photo 1576091160399-112ba8d25d1d) | Unsplash License |
+| assets/img/data-dashboard.jpg | Data analytics dashboard | https://images.unsplash.com/photo-1551288049-bebda4e38f71 (Unsplash photo 1551288049-bebda4e38f71) | Unsplash License |
+| assets/img/mathematics.jpg | Mathematical formulas / theory | https://images.unsplash.com/photo-1635070041078-e363dbe005cb (Unsplash photo 1635070041078-e363dbe005cb) | Unsplash License |
+| assets/img/library.jpg | Classical library / scholarship | https://images.unsplash.com/photo-1507842217343-583bb7270b66 (Unsplash photo 1507842217343-583bb7270b66) | Unsplash License |
+| assets/img/ai-neural.jpg | Circuit board / computing hardware macro (AI & computing) | https://images.unsplash.com/photo-1518770660439-4636190af475 (Unsplash photo 1518770660439-4636190af475) | Unsplash License |
+| assets/img/mentorship.jpg | Professionals in dress shirts reviewing documents/charts at a desk with laptops (formal mentorship / rigorous document review) | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 (Unsplash photo 1454165804606-c3d57bc86b40) | Unsplash License |
+| assets/img/campus.jpg | University campus building | https://images.unsplash.com/photo-1562774053-701939374585 (Unsplash photo 1562774053-701939374585) | Unsplash License |
+| assets/img/research-desk.jpg | Research writing / study desk | https://images.unsplash.com/photo-1434030216411-0b793f4b4173 (Unsplash photo 1434030216411-0b793f4b4173) | Unsplash License |
+
+## Uniqueness pass — Founder feedback, 2026-12-07 ("NOT the same picture twice — keep them all unique")
+
+Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25 unique files; the hero background `hero-network.jpg` in styles.css is likewise used once). The two Founder-approved replacements from the previous round were each kept in exactly one, most prominent slot: `ai-neural.jpg` (circuit board) in the building-vri.html banner, and `mentorship.jpg` (formal document review) in the index.html Mentor-Led Research feature card. All other former duplicate occurrences received new, distinct images below. Every people-containing image was visually read from the downloaded file before installation; candidates that failed the professional/rigorous standard (plaid shirts, shorts/t-shirts, elementary-school classroom, high-fiving pair, laughing café-style groups, a hand-drawn chart containing profanity, tax forms photographed on a floor with the photographer's legs in frame) were rejected and deleted.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/ai-datacentre.jpg | Server racks behind mesh doors, glowing green/amber cabling in a dark data centre | index.html — Artificial Intelligence pillar | https://images.unsplash.com/photo-1558494949-ef010cbdcc31 | Unsplash License |
+| assets/img/ai-chip.jpg | Macro photograph of an AMD Ryzen processor seated in its socket on a motherboard | portfolio.html — Building an Institute with AI | https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea | Unsplash License |
+| assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
+| assets/img/mentoring-portrait.jpg | Portrait of a professional man in a dark blazer, white shirt and glasses in a bright office | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1560250097-0b93528c311a | Unsplash License |
+| assets/img/institute-building.jpg | A modern red-brick university academic building with a glass entrance, lawns in front | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1592280771190-3e2e4d571952 | Unsplash License |
+| assets/img/vmrc-lecturehall.jpg | Rows of empty wooden seats in a university lecture hall | portfolio.html — VMRC card | https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4e0 | Unsplash License |
+| assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — banner | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
+| assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
+| assets/img/campus-graduates.jpg | Graduates in black gowns with teal-and-gold hoods throwing their caps at sunset | portfolio.html — Partnership Architecture card | https://images.unsplash.com/photo-1541339907198-e08756dedf3f | Unsplash License |
+| assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
+| assets/img/data-laptop.jpg | A laptop displaying an analytics dashboard with area charts and metrics | portfolio.html — Outreach at Scale / SES card | https://images.unsplash.com/photo-1460925895917-afdab827c52f | Unsplash License |
+| assets/img/training-study.jpg | A laptop and an open notebook with a pen on a wooden study desk by a window | portfolio.html — PRAMS Training and Templates card | https://images.unsplash.com/photo-1501504905252-473c47e087f8 | Unsplash License |
+| assets/img/public-health-laptop.jpg | A clinician's hands typing at a laptop, a stethoscope in the foreground | portfolio.html — PRAMS Data Weighting (CDC) card | https://images.unsplash.com/photo-1576091160550-2173dba999ef | Unsplash License |
+| assets/img/mathematics-linear.jpg | Close-up of a printed system of linear equations on paper | portfolio.html — Methods, Automation & Reproducible Workflows card | https://images.unsplash.com/photo-1509228468518-180dd4864904 | Unsplash License |
+| assets/img/registration-desk.jpg | Official forms and paperwork with a phone calculator laid out flat on a dark desk | portfolio.html — Student Registration & Family Delivery card | https://images.unsplash.com/photo-1554224154-26032ffc0d07 | Unsplash License |
+| assets/img/research-writing.jpg | Hands writing in a bound planner/report notebook on a wooden desk | portfolio.html — Virginia Comprehensive Harm Reduction card | https://images.unsplash.com/photo-1456324504439-367cee3b3c32 | Unsplash License |
+
+Fonts: Cormorant Garamond + Inter via Google Fonts (loaded remotely at view time; standard for a static preview).
+
+## Replacements — Founder feedback, 2026-12-07
+
+- `assets/img/ai-neural.jpg` — REPLACED per Founder feedback ("No robot on the bench please. Get a new AI picture."). The earlier pick (Unsplash photo 1620712943543-bcc4688e7485, a humanoid robot) was removed everywhere (index.html, building-vri.html, portfolio.html) and replaced with a macro photograph of a circuit board / motherboard with microchips and capacitors (Unsplash photo 1518770660439-4636190af475) — no robots, no humanoid figures. New image visually verified from the downloaded file before installation.
+- `assets/img/mentorship.jpg` — REPLACED per Founder feedback ("I do NOT like women with buzz cuts wearing jeans. I want professionalism and rigor."). The earlier pick (Unsplash photo 1522202176988-66273c2fd55f, a casual laughing café group in denim) was removed everywhere (index.html ×2, building-vri.html, portfolio.html ×2) and replaced with professionals in formal dress shirts reviewing handwritten charts and documents at a desk with laptops (Unsplash photo 1454165804606-c3d57bc86b40) — business attire, no denim, no casual café scene. New image visually verified from the downloaded file before installation; alt text updated to match.
