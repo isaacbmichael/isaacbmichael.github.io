@@ -44,10 +44,11 @@ h2.sec{font-size:2.4rem;color:var(--teal);border-bottom:3px solid var(--gold);di
 .pull{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-style:italic;color:var(--teal);border-left:4px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;margin:2rem 0;line-height:1.35}
 .banner{border-radius:14px;overflow:hidden;margin-bottom:2rem}
 .banner img{height:320px;width:100%;object-fit:cover}
-figure.photo{margin:0 0 1.6rem}
+figure.photo{margin:2.25rem auto}
 figure.photo img{border-radius:14px;border:3px solid var(--gold);box-shadow:0 8px 28px rgba(3,56,67,.18);width:100%;object-fit:cover}
-figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.55rem;text-align:center}
+figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.85rem;text-align:center}
 .photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1.6rem}
+.photo-row figure.photo{margin:0}
 .photo-row figure.photo img{height:auto;object-fit:initial}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1.6rem}
 .gallery figure.photo{margin:0}
@@ -60,7 +61,7 @@ figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;ma
 .gallery figure.photo img.op-40{object-position:50% 40%}
 .timeline{border-left:3px solid var(--gold);margin:1.5rem 0 0 .5rem;padding-left:1.6rem}
 .timeline div{margin-bottom:1.4rem;position:relative}
-.timeline div::before{content:'';position:absolute;left:-1.98rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gold);border:2px solid var(--teal)}
+.timeline div::before{content:'';position:absolute;left:calc(-2rem - 1.5px);top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gold);border:2px solid var(--teal)}
 .timeline b{color:var(--teal)}
 ul.clean{margin:.6rem 0 1.2rem 1.3rem}
 ul.clean li{margin-bottom:.55rem}
@@ -104,7 +105,7 @@ footer.site a{color:var(--gold)}
 }
 /* About Scholarship duo: deliberately smaller than full content width */
 .photo-row{max-width:78%;margin:1.6rem auto 0}
-figure.photo.photo-single{max-width:78%;margin:1.6rem auto 0}
+figure.photo.photo-single{max-width:78%;margin:2.25rem auto}
 figure.photo.photo-narrow{max-width:58%}
 figure.photo.photo-small{max-width:36%}
 /* Page transitions (Revision 6): gentle entrance, quick fade-out on internal navigation; disabled for reduced-motion above */
