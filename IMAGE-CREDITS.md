@@ -18,7 +18,7 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
-| assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — banner | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
+| assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — Executive Bio (moved from the Scholarship banner in Revision 7, 2026-12-08) | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
 | assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
 | assets/img/data-laptop.jpg | A laptop displaying an analytics dashboard with area charts and metrics | portfolio.html — Outreach at Scale / SES card | https://images.unsplash.com/photo-1460925895917-afdab827c52f | Unsplash License |
@@ -83,3 +83,11 @@ At the Founder's direction: (1) the Portfolio "Mentor Onboarding System — Live
 |---|---|---|---|---|
 | assets/img/onboarding-system.jpg | Hands typing on a laptop with an online document open on screen — completing a guided online process; no face shown | portfolio.html — Mentor Onboarding System card | https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d (Unsplash photo 1486312338219-ce68d2c6f44d) | Unsplash License |
 | assets/img/vri-hero-artwork.jpg | Dark teal mathematical artwork — handwritten equations, a matrix, Maxwell's equations and a glowing gold geometric network | building-vri.html — banner | https://virtualresearchinstitute.org/assets/images/home/vri-hero-abstract-research.webp (hero artwork, Virtual Research Institute homepage) | Virtual Research Institute (virtualresearchinstitute.org) |
+
+## Revision 7 — LSU block on About, 2026-12-08
+
+The About Scholarship section gains a Louisiana State University block (banner + heading + paragraph) mirroring the Baylor block. The photograph is of the LSU Quadrangle — deliberately NOT Memorial Tower, whose aerial photograph is already used once on portfolio.html. Visually verified from the downloaded file before installation: live oaks and lawn in the Quad, with a stucco building with arched openings and a red-tile roof beyond — LSU's Spanish-style Quadrangle architecture.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/lsu-quad.jpg | The Quadrangle at Louisiana State University, Baton Rouge — live oaks, benches and lawn, with an arched Spanish-style building beyond | about.html — Scholarship / LSU block banner | https://commons.wikimedia.org/wiki/File:Building_in_the_Quad,_Louisiana_State_University,_Baton_Rouge,_Louisana.jpg (Wikimedia Commons; photograph by davidpinter, via Panoramio) | CC BY 3.0 |

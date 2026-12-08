@@ -68,8 +68,6 @@ ul.clean li{margin-bottom:.55rem}
 footer.site{background:var(--teal);color:#dfe9e6;padding:2.2rem 1.25rem;text-align:center;font-size:.9rem}
 footer.site a{color:var(--gold)}
 @media(max-width:760px){
- .bio-top{grid-template-columns:1fr}
- .bio-top .disc-wrap{margin-top:1.5rem}
  .photo-row{max-width:100%}
  .hero-in{grid-template-columns:1fr;text-align:center}
  .hero img.portrait{margin:auto}
@@ -88,7 +86,7 @@ footer.site a{color:var(--gold)}
 .quote-disc.flipped .disc-inner{transform:rotateY(180deg)}
 .disc-face{position:absolute;inset:0;display:block;border-radius:50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
 .disc-front{border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35)}
-.disc-front img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.disc-front img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:scaleX(-1)}
 .disc-back{transform:rotateY(180deg);background:radial-gradient(circle at 50% 38%,var(--teal2),var(--teal) 72%);color:var(--ivory);border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.4rem;text-align:center}
 .disc-quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.28rem;line-height:1.32}
 .disc-quote.long{font-size:1.08rem}
@@ -97,9 +95,13 @@ footer.site a{color:var(--gold)}
 .disc-caption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.9rem}
 .disc-hint{font-size:.8rem}
 @media (prefers-reduced-motion: reduce){.disc-inner{transition:none}main,.hero,.stats{animation:none}body,.card,.btn,nav.main a{transition:none}.card:hover,.btn:hover{transform:none}}
-/* About: bio text left, quote disc right (stacks text-first on mobile) */
-.bio-top{display:grid;grid-template-columns:3fr 2fr;gap:2.5rem;align-items:start}
-.bio-top .disc-wrap{margin:.4rem auto 0}
+/* About: bio text wraps around the portrait disc (Revision 7) — disc floated right, prose flows around it and runs full width below it */
+.bio-flow::after{content:'';display:block;clear:both}
+.bio-flow .disc-wrap{float:right;width:320px;margin:.3rem 0 1.2rem 2rem;shape-outside:circle(160px at 160px 160px);shape-margin:.9rem}
+.bio-books{clear:both}
+@media(max-width:640px){
+ .bio-flow .disc-wrap{float:none;margin:0 auto 1.6rem;shape-outside:none;shape-margin:0}
+}
 /* About Scholarship duo: deliberately smaller than full content width */
 .photo-row{max-width:78%;margin:1.6rem auto 0}
 /* Page transitions (Revision 6): gentle entrance, quick fade-out on internal navigation; disabled for reduced-motion above */
