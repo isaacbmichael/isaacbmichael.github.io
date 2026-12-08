@@ -68,6 +68,9 @@ ul.clean li{margin-bottom:.55rem}
 footer.site{background:var(--teal);color:#dfe9e6;padding:2.2rem 1.25rem;text-align:center;font-size:.9rem}
 footer.site a{color:var(--gold)}
 @media(max-width:760px){
+ .bio-top{grid-template-columns:1fr}
+ .bio-top .disc-wrap{margin-top:1.5rem}
+ .photo-row{max-width:100%}
  .hero-in{grid-template-columns:1fr;text-align:center}
  .hero img.portrait{margin:auto}
  .hero h1{font-size:2.4rem}
@@ -93,4 +96,19 @@ footer.site a{color:var(--gold)}
 .disc-author{display:block;margin-top:.7rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .disc-caption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.9rem}
 .disc-hint{font-size:.8rem}
-@media (prefers-reduced-motion: reduce){.disc-inner{transition:none}}
+@media (prefers-reduced-motion: reduce){.disc-inner{transition:none}main,.hero,.stats{animation:none}body,.card,.btn,nav.main a{transition:none}.card:hover,.btn:hover{transform:none}}
+/* About: bio text left, quote disc right (stacks text-first on mobile) */
+.bio-top{display:grid;grid-template-columns:3fr 2fr;gap:2.5rem;align-items:start}
+.bio-top .disc-wrap{margin:.4rem auto 0}
+/* About Scholarship duo: deliberately smaller than full content width */
+.photo-row{max-width:78%;margin:1.6rem auto 0}
+/* Page transitions (Revision 6): gentle entrance, quick fade-out on internal navigation; disabled for reduced-motion above */
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+main,.hero,.stats{animation:pageIn .45s ease both}
+body{transition:opacity .18s ease}
+body.page-leaving{opacity:0}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(3,56,67,.15)}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(3,56,67,.22)}
+nav.main a{transition:color .2s ease,border-color .2s ease}
