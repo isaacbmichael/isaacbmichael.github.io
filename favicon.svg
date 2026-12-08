@@ -6,8 +6,8 @@
     </clipPath>
   </defs>
   <g clip-path="url(#clip)">
-    <rect x="544" y="4102" width="2037" height="3770" fill="#0F5B66" stroke="none"/>
-    <rect x="2917" y="2342" width="2038" height="5290" fill="#0F5B66" stroke="none"/>
-    <rect x="5291" y="582" width="2037" height="7290" fill="#0F5B66" stroke="none"/>
+    <rect x="544" y="4102" width="2037" height="3770" fill="#A67C2E" stroke="none"/>
+    <rect x="2917" y="2342" width="2038" height="5290" fill="#1E4A73" stroke="none"/>
+    <rect x="5291" y="582" width="2037" height="7290" fill="#14304D" stroke="none"/>
   </g>
 </svg>

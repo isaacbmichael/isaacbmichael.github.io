@@ -131,6 +131,11 @@ footer.site .copyright-line{margin:0 0 .1rem;font-size:.82rem;color:inherit;opac
 footer.site .credits-line{margin-top:.95rem;font-size:.78rem;color:inherit;opacity:.72}
 footer.site .credits-line a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 footer.site .credits-line a:hover,footer.site .credits-line a:focus{color:var(--gold);opacity:1}
+footer.site .footer-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:1180px;margin:0 auto}
+footer.site .footer-bar .copyright-line{justify-self:start;margin:0}
+footer.site .footer-bar .contact-row{justify-self:center;margin-top:0}
+footer.site .footer-bar .credits-line{justify-self:end;margin-top:0}
+@media(max-width:720px){footer.site .footer-bar{display:block}footer.site .footer-bar .contact-row{margin-top:1.15rem}footer.site .footer-bar .credits-line{margin-top:.95rem}}
 /* Credits page (Revision 19) */
 .credit-group{margin-bottom:2.4rem}
 .credit-group h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;color:var(--teal);margin-bottom:.5rem}
