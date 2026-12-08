@@ -99,3 +99,13 @@ At the Founder's direction, the About Scholarship LSU block is reordered (headin
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/lsu-zhilin-meeting.jpg | Isaac B. Michael with Cain Center colleagues and Zhilin Educational Group partners in conversation at LSU | portfolio.html — Partnership Architecture card | Founder's own photograph | © Isaac B. Michael |
+
+## Revision 11 — Caption dates and three new Founder photographs, 2026-12-08
+
+At the Founder's direction: (1) captions for his personal photographs now carry the dates he confirmed from his photo library (Barry Simon — April 2018; Zhilin partnership — April 2026; IWOTA trip tiles — 2017; Seattle Space Needle / National PRAMS — September 2024); (2) Scholarly Travels gains two tiles (Joint Mathematics Meetings, Atlanta, January 2017, and the National PRAMS Grantee Meeting panel, Seattle, September 2024), bringing the grid to eight; (3) the Executive Bio gains his October 2023 photograph arriving at the CDC, placed after the CDC/PRAMS paragraph with the narrow (58%) treatment. All three new photographs are the Founder's own and were visually verified from the files before installation: the Marriott Marquis atrium shows the "PULSE LOFT" landing and escalators from above; the PRAMS panel shows five panelists at a draped table and a speaker at a lectern on a purple-lit stage; the CDC photograph shows Isaac in glasses and a tan overcoat outside a modern glass building.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/jmm-atlanta.jpg | Atrium of the Atlanta Marriott Marquis from above — the Pulse Loft landing, escalators and conference attendees, January 2017 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
+| assets/img/prams-panel.jpg | Panel session at the National PRAMS Grantee Meeting, Seattle — five panelists at a draped table and a speaker at a lectern, purple-lit stage, September 2024 | about.html — Scholarly Travels tile | Founder's own photograph | © Isaac B. Michael |
+| assets/img/cdc-arrival.jpg | Isaac B. Michael in glasses and a tan overcoat outside a modern glass building, arriving at the CDC, Atlanta, October 2023 | about.html — Executive Bio figure (after the CDC/PRAMS paragraph) | Founder's own photograph | © Isaac B. Michael |
