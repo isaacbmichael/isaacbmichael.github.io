@@ -52,6 +52,12 @@ figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;ma
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1.6rem}
 .gallery figure.photo{margin:0}
 .gallery figure.photo img{height:320px;object-position:50% 20%}
+/* Per-image framing (Founder review 2026-12-08): subjects sit at different heights in each frame, so these override the generic anchors. .card img.op-62 ties .card img.face on specificity and wins by source order; the gallery rules out-specify the gallery default. */
+.card img.op-62{object-position:50% 62%}
+.gallery figure.photo img.op-88{object-position:50% 88%}
+.gallery figure.photo img.op-52{object-position:50% 52%}
+.gallery figure.photo img.op-45{object-position:50% 45%}
+.gallery figure.photo img.op-40{object-position:50% 40%}
 .timeline{border-left:3px solid var(--gold);margin:1.5rem 0 0 .5rem;padding-left:1.6rem}
 .timeline div{margin-bottom:1.4rem;position:relative}
 .timeline div::before{content:'';position:absolute;left:-1.98rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gold);border:2px solid var(--teal)}
