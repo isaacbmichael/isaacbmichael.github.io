@@ -30,30 +30,54 @@
 <li>Designed the Institute's academic model — Research Circles (10–12 students), Research Teams (5–7 students per mentor), and invitation-only Research Extension — for a Spring 2027 soft launch serving students in the United States and internationally.</li>
 <li>Directed a multi-agent AI engineering team (engineering lead, builders, independent review lane, coordinator) to build the mentor onboarding pipeline end to end — intake, interview, background screening, e-signature agreement, payment setup, readiness training, and final clearance — live in December 2026, with step-gated automated email triggers, duplicate-send protections, and human decisions preserved at invitation and screening.</li>
 <li>Built the student registration and family-delivery system: routine applications auto-admitted at one business day inside a published 1–3 business-day promise, secure Stripe payment links delivered through a guarded sender, automated day-three status notices, and no automatic declines.</li>
-<li>Stood up the Institute's communications infrastructure: a production email assistant answering routine enquiries across eight office aliases, and an Amazon SES outreach engine (50,000 messages/day) that sent 56,950 messages on its first campaign day to a cleaned list of 366,359 educators and contacts, with zero complaints.</li>
-<li>Negotiated the partnership architecture: LSU's Cain Center as sole Founding Academic Partner, a dual-credit university partnership model (undergraduate credit for students; graduate practicum credit for mentors), and a global affiliate programme — all on a uniform 5%, single-attribution royalty/commission principle that never stacks.</li>
+<li>Stood up the Institute's communications infrastructure: a production email assistant answering routine inquiries across eight office aliases, and an Amazon SES outreach engine (50,000 messages/day) that sent 56,950 messages on its first campaign day to a cleaned list of 366,359 educators and contacts, with zero complaints.</li>
+<li>Negotiated the partnership architecture: LSU's Cain Center as sole Founding Academic Partner, a dual-credit university partnership model (undergraduate credit for students; graduate practicum credit for mentors), and a global affiliate program — all on a uniform 5%, single-attribution royalty/commission principle that never stacks.</li>
 <li>Built an eight-platform institutional social-media presence with a daily posting system; engaged a fractional CMO and a board advisor for strategy and growth.</li>
 </ul>
 
 <h3>Centers for Disease Control and Prevention — Statistical &amp; Public Health Work</h3>
 <ul class="clean">
 <li>Co-led national data weighting for the Pregnancy Risk Assessment Monitoring System (PRAMS) across 50 jurisdictions, covering most U.S. live births; built modular SAS/R/SQL workflows with automated checks, sampling verification, and decision-tree–based nonresponse adjustments.</li>
-<li>Statistical mentor and advisor through the Statistical Advisory Group — one-on-one support on study questions, analysis-ready data, and methods from regression and generalised linear models to random forests and structural equation models.</li>
+<li>Statistical mentor and advisor through the Statistical Advisory Group — one-on-one support on study questions, analysis-ready data, and methods from regression and generalized linear models to random forests and structural equation models.</li>
 <li>Built PRAMS training and reusable templates so analyst teams produce consistent tables and outputs at scale; co-author of peer-reviewed studies and manuscript reviewer for mathematical and statistical journals.</li>
 </ul>
 
 <h3>Louisiana State University — Program Director, Virtual Math Research Circle</h3>
 <ul class="clean">
-<li>Program Director, VMRC, Gordon A. Cain Center for STEM Literacy, LSU. Expanded the programme into a year-round, international offering, securing multi-year funding, building partnerships including memorandums of understanding, and modernising operations and student protections.</li>
+<li>Program Director, VMRC, Gordon A. Cain Center for STEM Literacy, LSU. Expanded the program into a year-round, international offering, securing multi-year funding, building partnerships including memorandums of understanding, and modernizing operations and student protections.</li>
 </ul>
 
 <h3>Independent Evaluation &amp; Consulting</h3>
 <ul class="clean">
-<li>Designed evaluation and reporting systems for public agencies, including survey analysis and SAS-based reporting for Virginia's Comprehensive Harm Reduction programme with reusable, privacy-safe code and synthetic data.</li>
+<li>Designed evaluation and reporting systems for public agencies, including survey analysis and SAS-based reporting for Virginia's Comprehensive Harm Reduction program with reusable, privacy-safe code and synthetic data.</li>
 </ul>
 </div>
 <p style="margin-top:1.5rem"><a class="btn" href="../about/" style="background:#033843;color:#fff">Full executive bio →</a></p>
 </section>
 </main>
 <footer class="site"><p><strong style="color:#fff">Isaac B. Michael, PhD · MApSt</strong> — Mathematician · Statistician · Founder &amp; CEO, <a href="../building-vri/">Virtual Research Institute</a></p></footer>
+<script>
+/* Page transitions (Revision 6): fade out briefly on internal navigation; links work unchanged without JS. */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(href)) return;
+    var url;
+    try { url = new URL(a.href, window.location.href); } catch (err) { return; }
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname === window.location.pathname && url.hash) return;
+    e.preventDefault();
+    document.body.classList.add('page-leaving');
+    var done = false;
+    function go() { if (!done) { done = true; window.location.href = a.href; } }
+    setTimeout(go, 190);
+    setTimeout(go, 700);
+  });
+  window.addEventListener('pageshow', function () { document.body.classList.remove('page-leaving'); });
+})();
+</script>
 </body></html>
