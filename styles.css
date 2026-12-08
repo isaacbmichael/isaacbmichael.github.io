@@ -121,11 +121,11 @@ body.page-leaving{opacity:0}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,48,77,.22)}
 nav.main a{transition:color .2s ease,border-color .2s ease}
 
-/* Footer contact row + credits line (Revision 19) */
-footer.site .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem 1.7rem;margin-top:1.15rem}
-footer.site .contact-row a{display:inline-flex;align-items:center;gap:.45rem;color:inherit;opacity:.78;text-decoration:none;font-size:.88rem;font-weight:600;letter-spacing:.02em}
-footer.site .contact-row a svg{width:1.05rem;height:1.05rem;fill:currentColor;flex:none}
-footer.site .contact-row a:hover,footer.site .contact-row a:focus{color:var(--gold);opacity:1}
+/* Footer contact row + credits line (Revision 19; icons-only Revision 20) */
+footer.site .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.4rem;margin-top:1.15rem}
+footer.site .contact-row a{display:inline-flex;align-items:center;justify-content:center;padding:.3rem;color:var(--teal);text-decoration:none;font-size:1rem;line-height:1}
+footer.site .contact-row a svg{width:1.125em;height:1.125em;fill:currentColor;flex:none;display:block}
+footer.site .contact-row a:hover,footer.site .contact-row a:focus{color:var(--gold)}
 footer.site .credits-line{margin-top:.95rem;font-size:.78rem;color:inherit;opacity:.72}
 footer.site .credits-line a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 footer.site .credits-line a:hover,footer.site .credits-line a:focus{color:var(--gold);opacity:1}
