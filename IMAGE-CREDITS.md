@@ -91,3 +91,11 @@ The About Scholarship section gains a Louisiana State University block (banner +
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/lsu-quad.jpg | The Quadrangle at Louisiana State University, Baton Rouge — live oaks, benches and lawn, with an arched Spanish-style building beyond | about.html — Scholarship / LSU block banner | https://commons.wikimedia.org/wiki/File:Building_in_the_Quad,_Louisiana_State_University,_Baton_Rouge,_Louisana.jpg (Wikimedia Commons; photograph by davidpinter, via Panoramio) | CC BY 3.0 |
+
+## Revision 8 — Zhilin partnership photo in the LSU block, 2026-12-08
+
+At the Founder's direction, the About Scholarship LSU block is reordered (heading → Quad banner → paragraph, so the Quad photo no longer reads as part of the Baylor photos above it) and gains the Founder's own photograph of the Cain Center partnership meeting with Zhilin Educational Group at LSU, captioned "Cain Center partnership with Zhilin Educational Group, at LSU." Visually verified from the file before installation: Isaac at right in a light plaid blazer, Frank Neubrander (white hair) beside him, two Zhilin Educational Group visitors, and an LSU colleague, in conversation indoors at LSU.
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/lsu-zhilin-meeting.jpg | Isaac B. Michael with Cain Center colleagues and Zhilin Educational Group partners in conversation at LSU | about.html — Scholarship / LSU block | Founder's own photograph | © Isaac B. Michael |
