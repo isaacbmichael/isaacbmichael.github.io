@@ -5,6 +5,7 @@
       <circle cx="3936.0" cy="3936.0" r="3936.0"/>
     </clipPath>
   </defs>
+  <circle cx="3936.0" cy="3936.0" r="3936.0" fill="#FDFCF9"/>
   <g clip-path="url(#clip)">
     <rect x="544" y="4102" width="2037" height="3770" fill="#A67C2E" stroke="none"/>
     <rect x="2917" y="2342" width="2038" height="5290" fill="#1E4A73" stroke="none"/>
