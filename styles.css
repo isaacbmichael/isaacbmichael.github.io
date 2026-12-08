@@ -15,7 +15,7 @@ nav.main a:hover,nav.main a.active{color:var(--gold);border-bottom:2px solid var
 .burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
 .hero{background:linear-gradient(rgba(3,56,67,.88),rgba(3,56,67,.94)),url('assets/img/hero-network.jpg') center/cover;color:#fff;padding:4.5rem 1.25rem}
 .hero-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:220px 1fr;gap:2.5rem;align-items:center}
-.hero img.portrait{width:220px;height:220px;object-fit:cover;border-radius:50%;border:4px solid var(--gold);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.hero img.portrait{width:220px;height:220px;object-fit:cover;object-position:50% 25%;border-radius:50%;border:4px solid var(--gold);box-shadow:0 12px 40px rgba(0,0,0,.45)}
 .hero h1{font-size:3.2rem;line-height:1.05;font-weight:700}
 .hero .creds{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:.85rem;margin:.6rem 0 1rem}
 .hero p.lede{font-size:1.18rem;max-width:44rem;color:#eef3f0}
@@ -31,6 +31,7 @@ h2.sec{font-size:2.4rem;color:var(--teal);border-bottom:3px solid var(--gold);di
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(3,56,67,.08)}
 .card img{height:190px;width:100%;object-fit:cover}
+.card img.face{object-position:50% 20%}
 .card .body{padding:1.3rem 1.4rem 1.5rem}
 .card h3{font-size:1.55rem;color:var(--teal);margin-bottom:.45rem}
 .card p{font-size:.96rem;color:#374144}
@@ -47,10 +48,10 @@ figure.photo{margin:0 0 1.6rem}
 figure.photo img{border-radius:14px;border:3px solid var(--gold);box-shadow:0 8px 28px rgba(3,56,67,.18);width:100%;object-fit:cover}
 figure.photo figcaption{font-size:.88rem;color:var(--muted);font-style:italic;margin-top:.55rem;text-align:center}
 .photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1.6rem}
-.photo-row figure.photo img{height:340px}
+.photo-row figure.photo img{height:auto;object-fit:initial}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:1.6rem}
 .gallery figure.photo{margin:0}
-.gallery figure.photo img{height:320px}
+.gallery figure.photo img{height:320px;object-position:50% 20%}
 .timeline{border-left:3px solid var(--gold);margin:1.5rem 0 0 .5rem;padding-left:1.6rem}
 .timeline div{margin-bottom:1.4rem;position:relative}
 .timeline div::before{content:'';position:absolute;left:-1.98rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gold);border:2px solid var(--teal)}
@@ -78,7 +79,7 @@ footer.site a{color:var(--gold)}
 .quote-disc.flipped .disc-inner{transform:rotateY(180deg)}
 .disc-face{position:absolute;inset:0;display:block;border-radius:50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
 .disc-front{border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35)}
-.disc-front img{width:100%;height:100%;object-fit:cover}
+.disc-front img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .disc-back{transform:rotateY(180deg);background:radial-gradient(circle at 50% 38%,var(--teal2),var(--teal) 72%);color:var(--ivory);border:5px solid var(--gold);box-shadow:0 0 0 5px var(--teal),0 14px 34px rgba(3,56,67,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.4rem;text-align:center}
 .disc-quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.28rem;line-height:1.32}
 .disc-quote.long{font-size:1.08rem}
