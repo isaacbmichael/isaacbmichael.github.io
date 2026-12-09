@@ -6,8 +6,6 @@ All images below were downloaded locally into `assets/img/` (plus `assets/portra
 |---|---|---|---|
 | assets/portrait.jpg | Portrait of Isaac B. Michael | Personal photograph, courtesy of Isaac B. Michael. | Founder's own image |
 | assets/img/hero-network.jpg | Earth / global network at night (hero texture) | https://images.unsplash.com/photo-1451187580459-43490279c0fa (Unsplash photo 1451187580459-43490279c0fa) | Unsplash License |
-| assets/img/data-dashboard.jpg | Data analytics dashboard | https://images.unsplash.com/photo-1551288049-bebda4e38f71 (Unsplash photo 1551288049-bebda4e38f71) | Unsplash License |
-| assets/img/mathematics.jpg | Mathematical formulas / theory | https://images.unsplash.com/photo-1635070041078-e363dbe005cb (Unsplash photo 1635070041078-e363dbe005cb) | Unsplash License |
 | assets/img/mentorship.jpg | Professionals in dress shirts reviewing documents/charts at a desk with laptops (formal mentorship / rigorous document review) | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 (Unsplash photo 1454165804606-c3d57bc86b40) | Unsplash License |
 | assets/img/research-desk.jpg | Research writing / study desk | https://images.unsplash.com/photo-1434030216411-0b793f4b4173 (Unsplash photo 1434030216411-0b793f4b4173) | Unsplash License |
 
@@ -19,7 +17,6 @@ Every `<img>` slot across all 5 pages now uses a UNIQUE image file (25 slots, 25
 |---|---|---|---|---|
 | assets/img/mentoring-signing.jpg | Close-up of a hand in a dress shirt signing a document with a pen | index.html — Mentor Onboarding card | https://images.unsplash.com/photo-1450101499163-c8848c66ca85 | Unsplash License |
 | assets/img/library-antique.jpg | Antique leather-bound books on numbered wooden library shelves | about.html — Scholarship section banner (moved back from the Executive Bio in Revision 13, 2026-12-08) | https://images.unsplash.com/photo-1521587760476-6c12a4b040da | Unsplash License |
-| assets/img/library-curved.jpg | Curved, sweeping bookshelves of a great round library | portfolio.html — SAG Mentorship card | https://images.unsplash.com/photo-1524995997946-a1c2e315a42f | Unsplash License |
 | assets/img/campus-gothic.jpg | A historic brownstone Gothic Revival academic hall with clock tower and arched entrances, no people | resume.html — banner | https://images.pexels.com/photos/207729/pexels-photo-207729.jpeg (Pexels photo 207729) | Pexels License |
 | assets/img/data-laptop.jpg | A laptop displaying an analytics dashboard with area charts and metrics | portfolio.html — Outreach at Scale / SES card | https://images.unsplash.com/photo-1460925895917-afdab827c52f | Unsplash License |
 | assets/img/training-study.jpg | A laptop and an open notebook with a pen on a wooden study desk by a window | portfolio.html — PRAMS Training and Templates card | https://images.unsplash.com/photo-1501504905252-473c47e087f8 | Unsplash License |
@@ -71,8 +68,6 @@ At the Founder's direction: (1) all hardware imagery (circuit board, processor, 
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/ai-abstract-2.jpg | Cascading streams of glowing green code characters on black | portfolio.html — Building an Institute with AI card | https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5 (Unsplash photo 1526374965328-7f61d4dc18c5) | Unsplash License |
-| assets/img/ai-abstract-3.jpg | 3D digital artwork of the letters "AI" amid swirling lines of light over a dotted field | index.html — Artificial Intelligence pillar | https://images.unsplash.com/photo-1677442136019-21780ecad995 (Unsplash photo 1677442136019-21780ecad995) | Unsplash License |
-| assets/img/vri-online-mentorship.jpg | A laptop on a wooden desk displaying a many-participant video call, coffee mug beside it | index.html — Founder & CEO pillar | https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b (Unsplash photo 1588196749597-9ff075ee6b5b) | Unsplash License |
 | assets/img/vri-global-network.jpg | North America at night from space — city lights forming a web of golden nodes on deep blue | building-vri.html — second banner (Founding the Institute) | https://images.unsplash.com/photo-1446776653964-20c1d3a81b06 (Unsplash photo 1446776653964-20c1d3a81b06) | Unsplash License |
 
 ## Revision 5 — Onboarding photo and VRI hero artwork, 2026-12-08
@@ -125,3 +120,15 @@ At the Founder's direction, the About page is restructured: (1) the Executive Bi
 | File | Subject (visually verified) | Used in | Source page / CDN URL | License |
 |---|---|---|---|---|
 | assets/img/cdc-campus-wide.jpg | Exterior of the CDC's Tom Harkin Global Communications Center on the Edward R. Roybal Campus, Atlanta — teal glass facade, circular entrance drive and CDC sign | about.html — Executive Bio banner (after the first CDC paragraph) | https://commons.wikimedia.org/wiki/File:Tom_Harkin_Global_Communications_Center_PHIL_8876.tif (Wikimedia Commons; photograph by James Gathany, Centers for Disease Control and Prevention, PHIL 8876) | Public domain (work of the US federal government) |
+
+## Revision 28 — Authentic photographs on five cards, 2026-12-08
+
+At the Founder's direction, five stock photographs give way to more authentic imagery: three of his own photographs (his dissertation page, the Institute's automation code on his monitor, and his own desk) and two new stock photographs. The five retired files — `assets/img/mathematics.jpg`, `assets/img/ai-abstract-3.jpg`, `assets/img/vri-online-mentorship.jpg`, `assets/img/library-curved.jpg`, `assets/img/data-dashboard.jpg` — were deleted from `assets/img/` and their rows removed above. Every replacement was visually verified from the downloaded file before installation. The Founder's desk photograph is cropped to the right portion of the original frame so that no readable chat text from the left monitor remains; the chart monitor, keyboard, and desk remain. The SAG photograph shows two professionals in separate locations on a one-on-one video call — the foreground mentor takes notes while her colleague speaks on screen. An extensive search found no license-free photograph combining statistical code and charts in a professional setting; the PRAMS card therefore uses a bright, professional shot of statistical programming work — hands on a laptop whose screen is filled with numeric program output (number formatting and data values).
+
+| File | Subject (visually verified) | Used in | Source page / CDN URL | License |
+|---|---|---|---|---|
+| assets/img/dissertation-page.jpg | A printed page of the Founder's dissertation — dense integral and summation formulas from the Birman–Hardy–Rellich-type inequalities proofs | index.html — Theoretical Mathematics pillar | Founder's own photograph | © Isaac B. Michael |
+| assets/img/ai-systems-code.jpg | The Institute's automation code on a monitor — mentor-workflow keys (mentor_completion_roster_due, mentor_session_assignments, parseArgs) | index.html — Artificial Intelligence pillar | Founder's own photograph | © Isaac B. Michael |
+| assets/img/founder-desk.jpg | The Founder's desk — a monitor charting system activity above the wooden desk (right-hand crop of the original frame) | index.html — Founder & CEO pillar | Founder's own photograph | © Isaac B. Michael |
+| assets/img/sag-mentoring-call.jpg | A professional in earphones at her laptop, pen and notebook in hand, on a one-on-one video call with a colleague on screen | portfolio.html — SAG Mentorship card | https://images.pexels.com/photos/4226256/pexels-photo-4226256.jpeg (Pexels photo 4226256, photograph by Anna Shvets) | Pexels License |
+| assets/img/prams-sas-analysis.jpg | Hands typing on a laptop whose screen shows numeric program output — number formatting and data values | index.html — PRAMS Data Weighting card | https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg (Pexels photo 5926382, photograph by Sora Shimazaki) | Pexels License |
