@@ -132,3 +132,12 @@ At the Founder's direction, five stock photographs give way to more authentic im
 | assets/img/founder-desk.jpg | The Founder's desk — a monitor charting system activity above the wooden desk (right-hand crop of the original frame) | index.html — Founder & CEO pillar | Founder's own photograph | © Isaac B. Michael |
 | assets/img/sag-mentoring-call.jpg | A professional in earphones at her laptop, pen and notebook in hand, on a one-on-one video call with a colleague on screen | portfolio.html — SAG Mentorship card | https://images.pexels.com/photos/4226256/pexels-photo-4226256.jpeg (Pexels photo 4226256, photograph by Anna Shvets) | Pexels License |
 | assets/img/prams-sas-analysis.jpg | Hands typing on a laptop whose screen shows numeric program output — number formatting and data values | index.html — PRAMS Data Weighting card | https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg (Pexels photo 5926382, photograph by Sora Shimazaki) | Pexels License |
+
+## December 23, 2026 — Mentor research and onboarding card refresh
+
+The following founder-supplied VRI illustrations replace the homepage's earlier stock-photo placements (`mentorship.jpg` and `mentoring-signing.jpg`). The historical entries above are retained as a record of previous revisions. The MMS preview is a concept, not an operational dashboard; names and figures are illustrative.
+
+| File | Subject | Used in | Source |
+|---|---|---|---|
+| assets/img/vri-mentor-led-research.webp | Student participating in a virtual mathematics research session with a mentor and other students | index.html — Mentor-Led Research | Founder-supplied VRI illustration |
+| assets/img/vri-mms-concept.webp | Mentor Management System dashboard and mobile onboarding concept preview | index.html — Mentor Onboarding — Live | Founder-supplied VRI concept artwork |
