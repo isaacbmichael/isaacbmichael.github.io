@@ -140,4 +140,7 @@ The following founder-supplied VRI illustrations replace the homepage's earlier 
 | File | Subject | Used in | Source |
 |---|---|---|---|
 | assets/img/vri-mentor-led-research.webp | Student participating in a virtual mathematics research session with a mentor and other students | index.html — Mentor-Led Research | Founder-supplied VRI illustration |
-| assets/img/vri-mms-concept.webp | Mentor Management System dashboard and mobile onboarding concept preview | index.html — Mentor Onboarding — Live | Founder-supplied VRI concept artwork |
+| assets/img/vri-mms-concept.webp | Unbranded Mentor Management System dashboard and mobile onboarding concept preview (ATS, HRM, HRIS, HCMS and mentor lifecycle operations) | index.html — Mentor Onboarding — Live | AI-generated concept artwork (OpenAI, December 2026), approved by Founder; illustrative figures, not production data |
+
+
+The branded concept preview was replaced on 2026-12-23 with a Founder-approved, unbranded illustration to emphasize the human capital management and mentor operations engineering work. The live onboarding system and the under-development MMS concept remain explicitly distinguished.
